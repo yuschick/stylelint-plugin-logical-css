@@ -1,0 +1,134 @@
+{
+  "codeCoverage": {
+    "statements": 96.07,
+    "branches": 83.07,
+    "functions": 76.47,
+    "lines": 96.07
+  },
+  "commit": "7a8ba894bc10636b93a3786fb27a0f61aff998af",
+  "locked": {
+    "failed": 0,
+    "failureExamples": [],
+    "failuresByRule": {},
+    "passed": 217,
+    "stylelintVersion": "16.26.1",
+    "total": 217
+  },
+  "matrix": [
+    {
+      "failed": 217,
+      "failureExamples": [
+        "TypeError: Expected `moduleId` to be of type `string`, got `object`"
+      ],
+      "failuresByRule": {
+        "require-logical-keywords": 56,
+        "require-logical-units": 30,
+        "require-logical-properties": 131
+      },
+      "passed": 0,
+      "stylelintVersion": "14.0.0",
+      "total": 217
+    },
+    {
+      "failed": 5,
+      "failureExamples": [
+        "AssertionError: expected { Object (line, column, ...) } to match object { Object (text) }"
+      ],
+      "failuresByRule": {
+        "require-logical-keywords": 2,
+        "require-logical-properties": 2,
+        "require-logical-units": 1
+      },
+      "passed": 212,
+      "stylelintVersion": "14.16.1",
+      "total": 217
+    },
+    {
+      "failed": 5,
+      "failureExamples": [
+        "AssertionError: expected { Object (line, column, ...) } to match object { Object (text) }"
+      ],
+      "failuresByRule": {
+        "require-logical-keywords": 2,
+        "require-logical-properties": 2,
+        "require-logical-units": 1
+      },
+      "passed": 212,
+      "stylelintVersion": "15.0.0",
+      "total": 217
+    },
+    {
+      "failed": 5,
+      "failureExamples": [
+        "AssertionError: expected { Object (line, column, ...) } to match object { Object (text) }"
+      ],
+      "failuresByRule": {
+        "require-logical-keywords": 2,
+        "require-logical-properties": 2,
+        "require-logical-units": 1
+      },
+      "passed": 212,
+      "stylelintVersion": "15.11.0",
+      "total": 217
+    },
+    {
+      "failed": 5,
+      "failureExamples": [
+        "AssertionError: expected { Object (line, column, ...) } to match object { Object (text) }"
+      ],
+      "failuresByRule": {
+        "require-logical-keywords": 2,
+        "require-logical-properties": 2,
+        "require-logical-units": 1
+      },
+      "passed": 212,
+      "stylelintVersion": "16.0.0",
+      "total": 217
+    },
+    {
+      "failed": 0,
+      "failureExamples": [],
+      "failuresByRule": {},
+      "passed": 217,
+      "stylelintVersion": "16.26.1",
+      "total": 217
+    },
+    {
+      "failed": 0,
+      "failureExamples": [],
+      "failuresByRule": {},
+      "passed": 217,
+      "stylelintVersion": "17.0.0",
+      "total": 217
+    },
+    {
+      "failed": 0,
+      "failureExamples": [],
+      "failuresByRule": {},
+      "passed": 217,
+      "stylelintVersion": "17.16.0",
+      "total": 217
+    },
+    {
+      "failed": 0,
+      "failureExamples": [],
+      "failuresByRule": {},
+      "passed": 217,
+      "stylelintVersion": "18.0.0",
+      "total": 217
+    },
+    {
+      "failed": 0,
+      "failureExamples": [],
+      "failuresByRule": {},
+      "passed": 217,
+      "stylelintVersion": "18.3.0",
+      "total": 217
+    }
+  ],
+  "testsByRule": {
+    "require-logical-keywords": 56,
+    "require-logical-properties": 131,
+    "require-logical-units": 30
+  }
+}
