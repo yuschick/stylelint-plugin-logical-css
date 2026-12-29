@@ -1,0 +1,67 @@
+[
+  {
+    "counts": {
+      "logical-css/require-logical-keywords": 39,
+      "logical-css/require-logical-properties": 1742,
+      "logical-css/require-logical-units": 31,
+      "property-layout-mappings": 1817,
+      "unit-layout-mappings": 31,
+      "value-keyword-layout-mappings": 37
+    },
+    "errors": [],
+    "fileCount": 1,
+    "name": "Bootstrap 5.3.9"
+  },
+  {
+    "counts": {
+      "logical-css/require-logical-keywords": 14,
+      "logical-css/require-logical-properties": 498,
+      "logical-css/require-logical-units": 10,
+      "property-layout-mappings": 564,
+      "unit-layout-mappings": 5,
+      "value-keyword-layout-mappings": 12
+    },
+    "errors": [],
+    "fileCount": 92,
+    "name": "Bootstrap 5.3.9 SCSS"
+  },
+  {
+    "counts": {
+      "logical-css/require-logical-keywords": 0,
+      "logical-css/require-logical-properties": 0,
+      "logical-css/require-logical-units": 20,
+      "property-layout-mappings": 0,
+      "unit-layout-mappings": 20,
+      "value-keyword-layout-mappings": 0
+    },
+    "errors": [],
+    "fileCount": 1,
+    "name": "Open Props 1.7.23"
+  },
+  {
+    "counts": {
+      "logical-css/require-logical-keywords": 11,
+      "logical-css/require-logical-properties": 204,
+      "logical-css/require-logical-units": 3,
+      "property-layout-mappings": 229,
+      "unit-layout-mappings": 3,
+      "value-keyword-layout-mappings": 11
+    },
+    "errors": [],
+    "fileCount": 1,
+    "name": "Pico 2.1.1"
+  },
+  {
+    "counts": {
+      "logical-css/require-logical-keywords": 0,
+      "logical-css/require-logical-properties": 3,
+      "logical-css/require-logical-units": 0,
+      "property-layout-mappings": 3,
+      "unit-layout-mappings": 0,
+      "value-keyword-layout-mappings": 0
+    },
+    "errors": [],
+    "fileCount": 1,
+    "name": "modern-normalize 3.0.1"
+  }
+]

@@ -1,0 +1,1186 @@
+[
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-start: inherit }",
+    "physical": "a { border-top: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-end: inherit }",
+    "physical": "a { border-right: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-end: inherit }",
+    "physical": "a { border-bottom: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-start: inherit }",
+    "physical": "a { border-left: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-start-color: inherit }",
+    "physical": "a { border-top-color: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-end-color: inherit }",
+    "physical": "a { border-right-color: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-end-color: inherit }",
+    "physical": "a { border-bottom-color: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-start-color: inherit }",
+    "physical": "a { border-left-color: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-start-style: inherit }",
+    "physical": "a { border-top-style: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-end-style: inherit }",
+    "physical": "a { border-right-style: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-end-style: inherit }",
+    "physical": "a { border-bottom-style: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-start-style: inherit }",
+    "physical": "a { border-left-style: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-start-width: inherit }",
+    "physical": "a { border-top-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-end-width: inherit }",
+    "physical": "a { border-right-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-end-width: inherit }",
+    "physical": "a { border-bottom-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-start-width: inherit }",
+    "physical": "a { border-left-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-start-start-radius: inherit }",
+    "physical": "a { border-top-left-radius: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-start-end-radius: inherit }",
+    "physical": "a { border-top-right-radius: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-end-end-radius: inherit }",
+    "physical": "a { border-bottom-right-radius: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-end-start-radius: inherit }",
+    "physical": "a { border-bottom-left-radius: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { inset-block-start: inherit }",
+    "physical": "a { top: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { inset-inline-end: inherit }",
+    "physical": "a { right: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { inset-block-end: inherit }",
+    "physical": "a { bottom: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { inset-inline-start: inherit }",
+    "physical": "a { left: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { margin-block-start: inherit }",
+    "physical": "a { margin-top: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { margin-inline-end: inherit }",
+    "physical": "a { margin-right: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { margin-block-end: inherit }",
+    "physical": "a { margin-bottom: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { margin-inline-start: inherit }",
+    "physical": "a { margin-left: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { padding-block-start: inherit }",
+    "physical": "a { padding-top: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { padding-inline-end: inherit }",
+    "physical": "a { padding-right: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { padding-block-end: inherit }",
+    "physical": "a { padding-bottom: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { padding-inline-start: inherit }",
+    "physical": "a { padding-left: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-margin-block-start: inherit }",
+    "physical": "a { scroll-margin-top: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-margin-inline-end: inherit }",
+    "physical": "a { scroll-margin-right: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-margin-block-end: inherit }",
+    "physical": "a { scroll-margin-bottom: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-margin-inline-start: inherit }",
+    "physical": "a { scroll-margin-left: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-padding-block-start: inherit }",
+    "physical": "a { scroll-padding-top: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-padding-inline-end: inherit }",
+    "physical": "a { scroll-padding-right: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-padding-block-end: inherit }",
+    "physical": "a { scroll-padding-bottom: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { scroll-padding-inline-start: inherit }",
+    "physical": "a { scroll-padding-left: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { inline-size: inherit }",
+    "physical": "a { width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { block-size: inherit }",
+    "physical": "a { height: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { min-inline-size: inherit }",
+    "physical": "a { min-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { min-block-size: inherit }",
+    "physical": "a { min-height: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { max-inline-size: inherit }",
+    "physical": "a { max-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { max-block-size: inherit }",
+    "physical": "a { max-height: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { contain-intrinsic-inline-size: inherit }",
+    "physical": "a { contain-intrinsic-width: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { contain-intrinsic-block-size: inherit }",
+    "physical": "a { contain-intrinsic-height: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overflow-inline: inherit }",
+    "physical": "a { overflow-x: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overflow-block: inherit }",
+    "physical": "a { overflow-y: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overscroll-behavior-inline: inherit }",
+    "physical": "a { overscroll-behavior-x: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overscroll-behavior-block: inherit }",
+    "physical": "a { overscroll-behavior-y: inherit }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-start-start-shape: inherit }",
+    "physical": "a { corner-top-left-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-start-end-shape: inherit }",
+    "physical": "a { corner-top-right-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-end-end-shape: inherit }",
+    "physical": "a { corner-bottom-right-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-end-start-shape: inherit }",
+    "physical": "a { corner-bottom-left-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-block-start-shape: inherit }",
+    "physical": "a { corner-top-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-inline-end-shape: inherit }",
+    "physical": "a { corner-right-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-block-end-shape: inherit }",
+    "physical": "a { corner-bottom-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { corner-inline-start-shape: inherit }",
+    "physical": "a { corner-left-shape: inherit }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { background-position-inline: inherit }",
+    "physical": "a { background-position-x: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { background-position-block: inherit }",
+    "physical": "a { background-position-y: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { background-repeat-inline: inherit }",
+    "physical": "a { background-repeat-x: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { background-repeat-block: inherit }",
+    "physical": "a { background-repeat-y: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-start-clip: inherit }",
+    "physical": "a { border-top-clip: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-start-radius: inherit }",
+    "physical": "a { border-top-radius: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overflow-clip-margin-block-start: inherit }",
+    "physical": "a { overflow-clip-margin-top: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-end-clip: inherit }",
+    "physical": "a { border-right-clip: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-end-radius: inherit }",
+    "physical": "a { border-right-radius: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overflow-clip-margin-inline-end: inherit }",
+    "physical": "a { overflow-clip-margin-right: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-end-clip: inherit }",
+    "physical": "a { border-bottom-clip: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-block-end-radius: inherit }",
+    "physical": "a { border-bottom-radius: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overflow-clip-margin-block-end: inherit }",
+    "physical": "a { overflow-clip-margin-bottom: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-start-clip: inherit }",
+    "physical": "a { border-left-clip: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { border-inline-start-radius: inherit }",
+    "physical": "a { border-left-radius: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Properties",
+    "fixed": "a { overflow-clip-margin-inline-start: inherit }",
+    "physical": "a { overflow-clip-margin-left: inherit }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Property names in values",
+    "fixed": "a { transition: inline-size 1s }",
+    "physical": "a { transition: width 1s }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Property names in values",
+    "fixed": "a { transition: margin-inline-start 1s ease, opacity 2s }",
+    "physical": "a { transition: margin-left 1s ease, opacity 2s }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Property names in values",
+    "fixed": "a { transition-property: block-size, border-block-start-color }",
+    "physical": "a { transition-property: height, border-top-color }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Property names in values",
+    "fixed": "a { will-change: inset-block-start }",
+    "physical": "a { will-change: top }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { margin-block: 1px 3px; margin-inline: 4px 2px }",
+    "physical": "a { margin: 1px 2px 3px 4px }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { padding-block: 1px 3px; padding-inline: 4px 2px }",
+    "physical": "a { padding: 1px 2px 3px 4px }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { scroll-margin-block: 1px 3px; scroll-margin-inline: 4px 2px }",
+    "physical": "a { scroll-margin: 1px 2px 3px 4px }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { scroll-padding-block: 1px 3px; scroll-padding-inline: 4px 2px }",
+    "physical": "a { scroll-padding: 1px 2px 3px 4px }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { inset-block: 1px 3px; inset-inline: 4px 2px }",
+    "physical": "a { inset: 1px 2px 3px 4px }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { border-block-color: red; border-inline-color: blue }",
+    "physical": "a { border-color: red blue }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { border-block-style: solid; border-inline-style: dotted }",
+    "physical": "a { border-style: solid dotted }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { border-block-width: 1px; border-inline-width: 2px }",
+    "physical": "a { border-width: 1px 2px }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { overflow-block: auto; overflow-inline: hidden }",
+    "physical": "a { overflow: hidden auto }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Shorthands in physical order",
+    "fixed": "a { overscroll-behavior-block: contain; overscroll-behavior-inline: none }",
+    "physical": "a { overscroll-behavior: none contain }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { float: inline-start }",
+    "physical": "a { float: left }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { float: inline-end }",
+    "physical": "a { float: right }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { clear: inline-start }",
+    "physical": "a { clear: left }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { clear: inline-end }",
+    "physical": "a { clear: right }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { resize: inline }",
+    "physical": "a { resize: horizontal }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { resize: block }",
+    "physical": "a { resize: vertical }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { text-align: start }",
+    "physical": "a { text-align: left }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { text-align: end }",
+    "physical": "a { text-align: right }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { text-align-last: start }",
+    "physical": "a { text-align-last: left }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { text-align-last: end }",
+    "physical": "a { text-align-last: right }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { background-position: inline-start block-start }",
+    "physical": "a { background-position: left top }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { mask-position: inline-end block-end }",
+    "physical": "a { mask-position: right bottom }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { object-position: inline-start block-start }",
+    "physical": "a { object-position: left top }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { offset-anchor: inline-start block-start }",
+    "physical": "a { offset-anchor: left top }",
+    "support": "none",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { offset-position: inline-end block-end }",
+    "physical": "a { offset-position: right bottom }",
+    "support": "none",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { background-repeat: repeat-inline }",
+    "physical": "a { background-repeat: repeat-x }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Keywords",
+    "fixed": "a { background-repeat: repeat-block }",
+    "physical": "a { background-repeat: repeat-y }",
+    "support": "none",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10vi }",
+    "physical": "a { font-size: 10vw }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10vb }",
+    "physical": "a { font-size: 10vh }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10dvi }",
+    "physical": "a { font-size: 10dvw }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10dvb }",
+    "physical": "a { font-size: 10dvh }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10lvi }",
+    "physical": "a { font-size: 10lvw }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10lvb }",
+    "physical": "a { font-size: 10lvh }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10svi }",
+    "physical": "a { font-size: 10svw }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10svb }",
+    "physical": "a { font-size: 10svh }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10cqi }",
+    "physical": "a { font-size: 10cqw }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Units",
+    "fixed": "a { font-size: 10cqb }",
+    "physical": "a { font-size: 10cqh }",
+    "support": "all",
+    "plugin": "fixed",
+    "stylelint": "fixed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-area: block-start }",
+    "physical": "a { position-area: top }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-area: block-end inline-end }",
+    "physical": "a { position-area: bottom right }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-area: span-inline-start }",
+    "physical": "a { position-area: span-left }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-try-fallbacks: flip-inline }",
+    "physical": "a { position-try-fallbacks: flip-x }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-try-fallbacks: flip-block }",
+    "physical": "a { position-try-fallbacks: flip-y }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-try-fallbacks: block-end }",
+    "physical": "a { position-try-fallbacks: bottom }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-try-order: most-inline-size }",
+    "physical": "a { position-try-order: most-width }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { position-try-order: most-block-size }",
+    "physical": "a { position-try-order: most-height }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { inset-inline-start: anchor(end) }",
+    "physical": "a { inset-inline-start: anchor(right) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { inset-block-start: anchor(end) }",
+    "physical": "a { inset-block-start: anchor(bottom) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { inline-size: anchor-size(inline) }",
+    "physical": "a { inline-size: anchor-size(width) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Anchor positioning",
+    "fixed": "a { block-size: anchor-size(--a block) }",
+    "physical": "a { block-size: anchor-size(--a height) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { scroll-snap-type: inline mandatory }",
+    "physical": "a { scroll-snap-type: x mandatory }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { scroll-snap-type: block proximity }",
+    "physical": "a { scroll-snap-type: y proximity }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { scroll-timeline-axis: inline }",
+    "physical": "a { scroll-timeline-axis: x }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { scroll-timeline-axis: block }",
+    "physical": "a { scroll-timeline-axis: y }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { scroll-timeline: --page block }",
+    "physical": "a { scroll-timeline: --page y }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { view-timeline-axis: inline }",
+    "physical": "a { view-timeline-axis: x }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { view-timeline: --card inline }",
+    "physical": "a { view-timeline: --card x }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { animation-timeline: scroll(inline) }",
+    "physical": "a { animation-timeline: scroll(x) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { animation-timeline: scroll(root block) }",
+    "physical": "a { animation-timeline: scroll(root y) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "Scroll snap and timelines",
+    "fixed": "a { animation-timeline: view(inline 10%) }",
+    "physical": "a { animation-timeline: view(x 10%) }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container (min-inline-size: 20rem) { a { color: red } }",
+    "physical": "@container (min-width: 20rem) { a { color: red } }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container (max-block-size: 20rem) { a { color: red } }",
+    "physical": "@container (max-height: 20rem) { a { color: red } }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container (inline-size > 20rem) { a { color: red } }",
+    "physical": "@container (width > 20rem) { a { color: red } }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container card (20rem < inline-size < 40rem) { a { color: red } }",
+    "physical": "@container card (20rem < width < 40rem) { a { color: red } }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container (inline-size > 50vi) { a { color: red } }",
+    "physical": "@container (inline-size > 50vw) { a { color: red } }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@media (width > 50vi) { a { color: red } }",
+    "physical": "@media (width > 50vw) { a { color: red } }",
+    "support": "all",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container scroll-state(stuck: block-start) { a { color: red } }",
+    "physical": "@container scroll-state(stuck: top) { a { color: red } }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container scroll-state(snapped: inline) { a { color: red } }",
+    "physical": "@container scroll-state(snapped: x) { a { color: red } }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  },
+  {
+    "category": "At-rule conditions",
+    "fixed": "@container scroll-state(scrollable: inline-end) { a { color: red } }",
+    "physical": "@container scroll-state(scrollable: right) { a { color: red } }",
+    "support": "some",
+    "plugin": "missed",
+    "stylelint": "missed"
+  }
+]

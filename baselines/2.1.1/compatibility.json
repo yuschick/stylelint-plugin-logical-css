@@ -1,0 +1,52 @@
+[
+  {
+    "canFix": false,
+    "canReport": false,
+    "stylelintVersion": "14.0.0"
+  },
+  {
+    "canFix": false,
+    "canReport": true,
+    "stylelintVersion": "14.16.1"
+  },
+  {
+    "canFix": false,
+    "canReport": true,
+    "stylelintVersion": "15.0.0"
+  },
+  {
+    "canFix": false,
+    "canReport": true,
+    "stylelintVersion": "15.11.0"
+  },
+  {
+    "canFix": false,
+    "canReport": true,
+    "stylelintVersion": "16.0.0"
+  },
+  {
+    "canFix": true,
+    "canReport": true,
+    "stylelintVersion": "16.26.1"
+  },
+  {
+    "canFix": true,
+    "canReport": true,
+    "stylelintVersion": "17.0.0"
+  },
+  {
+    "canFix": true,
+    "canReport": true,
+    "stylelintVersion": "17.16.0"
+  },
+  {
+    "canFix": true,
+    "canReport": true,
+    "stylelintVersion": "18.0.0"
+  },
+  {
+    "canFix": true,
+    "canReport": true,
+    "stylelintVersion": "18.3.0"
+  }
+]

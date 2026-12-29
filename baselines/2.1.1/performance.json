@@ -1,0 +1,32 @@
+{
+  "builtInRules": [
+    {
+      "medianMs": 16.348,
+      "name": "property-layout-mappings"
+    },
+    {
+      "medianMs": 3.304,
+      "name": "unit-layout-mappings"
+    },
+    {
+      "medianMs": 2.505,
+      "name": "value-keyword-layout-mappings"
+    }
+  ],
+  "fileCount": 96,
+  "rules": [
+    {
+      "medianMs": 3.388,
+      "name": "logical-css/require-logical-keywords"
+    },
+    {
+      "medianMs": 14.665,
+      "name": "logical-css/require-logical-properties"
+    },
+    {
+      "medianMs": 2.965,
+      "name": "logical-css/require-logical-units"
+    }
+  ],
+  "runs": 5
+}

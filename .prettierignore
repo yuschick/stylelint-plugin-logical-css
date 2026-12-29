@@ -1,0 +1,7 @@
+dist/
+package-lock.json
+CHANGELOG.md
+ROADMAP.md
+
+# Third-party stylesheets, kept exactly as published
+scripts/baseline/fixtures/
