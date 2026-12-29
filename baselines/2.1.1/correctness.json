@@ -1,0 +1,949 @@
+[
+  {
+    "code": "@page { margin-left: 1cm }",
+    "reason": "A page box has physical margins",
+    "category": "At-rules and nesting",
+    "fixed": "@page { margin-left: 1cm }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "@page { margin-inline-start: 1cm }",
+      "hasExactRanges": false,
+      "ranges": ["margin-left: 1cm"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "@page { margin-left: 1cm }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "@media (min-width: 20rem) { a { color: red } }",
+    "reason": "Media queries have no logical size features",
+    "category": "At-rules and nesting",
+    "fixed": "@media (min-width: 20rem) { a { color: red } }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "@media (min-width: 20rem) { a { color: red } }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "@media (min-width: 20rem) { a { color: red } }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "@container style(--width: 20rem) { a { color: red } }",
+    "reason": "`--width` is a custom property",
+    "category": "At-rules and nesting",
+    "fixed": "@container style(--width: 20rem) { a { color: red } }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "@container style(--width: 20rem) { a { color: red } }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "@container style(--width: 20rem) { a { color: red } }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "@keyframes slide { from { left: 0 } }",
+    "fixed": "@keyframes slide { from { inset-inline-start: 0 } }",
+    "ranges": ["left"],
+    "reason": "Keyframes hold ordinary declarations",
+    "category": "At-rules and nesting",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "@keyframes slide { from { inset-inline-start: 0 } }",
+      "hasExactRanges": false,
+      "ranges": ["left: 0"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "@keyframes slide { from { inset-inline-start: 0 } }",
+      "hasExactRanges": true,
+      "ranges": ["left"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "@position-try --below { top: 0 }",
+    "fixed": "@position-try --below { inset-block-start: 0 }",
+    "ranges": ["top"],
+    "reason": "A position option holds ordinary declarations",
+    "category": "At-rules and nesting",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "@position-try --below { inset-block-start: 0 }",
+      "hasExactRanges": false,
+      "ranges": ["top: 0"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "@position-try --below { inset-block-start: 0 }",
+      "hasExactRanges": true,
+      "ranges": ["top"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { & b { float: left } }",
+    "fixed": "a { & b { float: inline-start } }",
+    "ranges": ["left"],
+    "reason": "Nested rules hold ordinary declarations",
+    "category": "At-rules and nesting",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { & b { float: inline-start } }",
+      "hasExactRanges": false,
+      "ranges": ["float: left"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { & b { float: inline-start } }",
+      "hasExactRanges": true,
+      "ranges": ["left"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { @media (width > 20rem) { height: 1px } }",
+    "fixed": "a { @media (width > 20rem) { block-size: 1px } }",
+    "ranges": ["height"],
+    "reason": "A nested condition holds ordinary declarations",
+    "category": "At-rules and nesting",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { @media (width > 20rem) { block-size: 1px } }",
+      "hasExactRanges": false,
+      "ranges": ["height: 1px"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { @media (width > 20rem) { block-size: 1px } }",
+      "hasExactRanges": true,
+      "ranges": ["height"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { --width: 1px }",
+    "reason": "The name belongs to the author",
+    "category": "Custom properties",
+    "fixed": "a { --width: 1px }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { --width: 1px }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { --width: 1px }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { --side: left }",
+    "reason": "Where the value is used is not known",
+    "category": "Custom properties",
+    "fixed": "a { --side: left }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { --side: left }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { --side: left }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { text-align: var(--left) }",
+    "reason": "The name belongs to the author",
+    "category": "Custom properties",
+    "fixed": "a { text-align: var(--left) }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { text-align: var(--left) }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { text-align: var(--left) }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { text-align: var(--side, left) }",
+    "fixed": "a { text-align: var(--side, start) }",
+    "ranges": ["left"],
+    "reason": "A fallback is used as the value",
+    "category": "Custom properties",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { text-align: var(--side, left) }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "missed"
+    },
+    "stylelint": {
+      "fixed": "a { text-align: var(--side, start) }",
+      "hasExactRanges": true,
+      "ranges": ["left"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { --size: 10vw }",
+    "fixed": "a { --size: 10vi }",
+    "ranges": ["vw"],
+    "reason": "A unit means the same wherever it is used",
+    "category": "Custom properties",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { --size: 10vi }",
+      "hasExactRanges": false,
+      "ranges": ["--size: 10vw"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { --size: 10vi }",
+      "hasExactRanges": true,
+      "ranges": ["vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { WIDTH: 1px }",
+    "fixed": "a { inline-size: 1px }",
+    "ranges": ["WIDTH"],
+    "reason": "Property names ignore case",
+    "category": "Letter case",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { WIDTH: 1px }",
+      "hasExactRanges": false,
+      "ranges": ["WIDTH: 1px"],
+      "status": "wrong fix"
+    },
+    "stylelint": {
+      "fixed": "a { inline-size: 1px }",
+      "hasExactRanges": true,
+      "ranges": ["WIDTH"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { FLOAT: left }",
+    "fixed": "a { FLOAT: inline-start }",
+    "ranges": ["left"],
+    "reason": "Property names ignore case",
+    "category": "Letter case",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { FLOAT: left }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "missed"
+    },
+    "stylelint": {
+      "fixed": "a { FLOAT: inline-start }",
+      "hasExactRanges": true,
+      "ranges": ["left"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { float: LEFT }",
+    "fixed": "a { float: inline-start }",
+    "ranges": ["LEFT"],
+    "reason": "Keywords ignore case",
+    "category": "Letter case",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { float: inline-start }",
+      "hasExactRanges": false,
+      "ranges": ["float: LEFT"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { float: inline-start }",
+      "hasExactRanges": true,
+      "ranges": ["LEFT"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: 10VH }",
+    "fixed": "a { font-size: 10vb }",
+    "ranges": ["VH"],
+    "reason": "Units ignore case",
+    "category": "Letter case",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-size: 10VH }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "missed"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: 10vb }",
+      "hasExactRanges": true,
+      "ranges": ["VH"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: 10Vw }",
+    "fixed": "a { font-size: 10vi }",
+    "ranges": ["Vw"],
+    "reason": "Units ignore case",
+    "category": "Letter case",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-size: 10Vw }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "missed"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: 10vi }",
+      "hasExactRanges": true,
+      "ranges": ["Vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "caption { caption-side: top }",
+    "reason": "`top` already follows the writing mode, and `block-start` is not valid",
+    "category": "No valid equivalent",
+    "fixed": "caption { caption-side: top }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "caption { caption-side: block-start }",
+      "hasExactRanges": false,
+      "ranges": ["caption-side: top"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "caption { caption-side: top }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "caption { caption-side: bottom }",
+    "reason": "`bottom` already follows the writing mode, and `block-end` is not valid",
+    "category": "No valid equivalent",
+    "fixed": "caption { caption-side: bottom }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "caption { caption-side: block-end }",
+      "hasExactRanges": false,
+      "ranges": ["caption-side: bottom"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "caption { caption-side: bottom }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { -webkit-border-top-left-radius: 1px }",
+    "reason": "The prefixed property has no logical form",
+    "category": "No valid equivalent",
+    "fixed": "a { -webkit-border-top-left-radius: 1px }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { -webkit-border-start-start-radius: 1px }",
+      "hasExactRanges": false,
+      "ranges": ["-webkit-border-top-left-radius: 1px"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "a { -webkit-border-top-left-radius: 1px }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { transform-origin: left top }",
+    "reason": "The property takes no logical keywords",
+    "category": "No valid equivalent",
+    "fixed": "a { transform-origin: left top }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { transform-origin: left top }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { transform-origin: left top }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { touch-action: pan-x }",
+    "reason": "The property takes no logical keywords",
+    "category": "No valid equivalent",
+    "fixed": "a { touch-action: pan-x }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { touch-action: pan-x }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { touch-action: pan-x }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { text-underline-position: left }",
+    "reason": "The property takes no logical keywords",
+    "category": "No valid equivalent",
+    "fixed": "a { text-underline-position: left }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { text-underline-position: left }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { text-underline-position: left }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { background: linear-gradient(to left, red, blue) }",
+    "reason": "Gradients take no logical keywords",
+    "category": "No valid equivalent",
+    "fixed": "a { background: linear-gradient(to left, red, blue) }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { background: linear-gradient(to left, red, blue) }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { background: linear-gradient(to left, red, blue) }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: .5vw }",
+    "fixed": "a { font-size: .5vi }",
+    "ranges": ["vw"],
+    "reason": "A number may start with a dot",
+    "category": "Numbers",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-size: .5vi }",
+      "hasExactRanges": false,
+      "ranges": ["font-size: .5vw"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: .5vi }",
+      "hasExactRanges": true,
+      "ranges": ["vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { margin-block: -12.75vh }",
+    "fixed": "a { margin-block: -12.75vb }",
+    "ranges": ["vh"],
+    "reason": "A number may be negative and have decimals",
+    "category": "Numbers",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { margin-block: -12.75vb }",
+      "hasExactRanges": false,
+      "ranges": ["margin-block: -12.75vh"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { margin-block: -12.75vb }",
+      "hasExactRanges": true,
+      "ranges": ["vh"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: 1e2vw }",
+    "fixed": "a { font-size: 1e2vi }",
+    "ranges": ["vw"],
+    "reason": "A number may have an exponent",
+    "category": "Numbers",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-size: 1e2vw }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "missed"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: 1e2vi }",
+      "hasExactRanges": true,
+      "ranges": ["vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { width: 1px }",
+    "options": {
+      "rule": "require-logical-properties",
+      "secondary": {
+        "disableFix": true
+      }
+    },
+    "ranges": ["width"],
+    "reason": "Stylelint’s `disableFix` reports without fixing",
+    "category": "Options",
+    "fixed": "a { width: 1px }",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { width: 1px }",
+      "hasExactRanges": false,
+      "ranges": ["width: 1px"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { width: 10px }",
+    "options": {
+      "rule": "require-logical-properties",
+      "secondary": {
+        "ignore": ["width"]
+      }
+    },
+    "reason": "The property is ignored",
+    "category": "Options",
+    "fixed": "a { width: 10px }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { width: 10px }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { width: 10px }",
+    "options": {
+      "rule": "require-logical-properties",
+      "secondary": {
+        "ignore": "width"
+      }
+    },
+    "reason": "Stylelint’s list options take a single value too",
+    "category": "Options",
+    "fixed": "a { width: 10px }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { inline-size: 10px }",
+      "hasExactRanges": false,
+      "ranges": ["width: 10px"],
+      "status": "false alarm"
+    }
+  },
+  {
+    "code": "a { margin-left: 10px }",
+    "options": {
+      "rule": "require-logical-properties",
+      "secondary": {
+        "ignore": ["/^margin-/"]
+      }
+    },
+    "reason": "Stylelint’s list options take regular expressions",
+    "category": "Options",
+    "fixed": "a { margin-left: 10px }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "error": "Invalid value \"/^margin-/\" for option \"ignore\" of rule \"logical-css/require-logical-properties\"",
+      "fixed": "a { margin-left: 10px }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "crash or invalid option"
+    }
+  },
+  {
+    "code": "a { float: $left; }",
+    "reason": "A Sass variable",
+    "syntax": "scss",
+    "category": "Preprocessors",
+    "fixed": "a { float: $left; }",
+    "ranges": [],
+    "plugin": {
+      "fixed": "a { float: $left; }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { float: $left; }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { #{$side}-left: 1px; }",
+    "reason": "Sass interpolation",
+    "syntax": "scss",
+    "category": "Preprocessors",
+    "fixed": "a { #{$side}-left: 1px; }",
+    "ranges": [],
+    "plugin": {
+      "fixed": "a { #{$side}-left: 1px; }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { #{$side}-left: 1px; }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { margin: { left: 1px; } }",
+    "reason": "A Sass nested property, `margin-left`, not `left`",
+    "syntax": "scss",
+    "category": "Preprocessors",
+    "fixed": "a { margin: { left: 1px; } }",
+    "ranges": [],
+    "plugin": {
+      "fixed": "a { margin: { inset-inline-start: 1px; } }",
+      "hasExactRanges": false,
+      "ranges": ["left: 1px;"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "a { margin: { inset-inline-start: 1px; } }",
+      "hasExactRanges": false,
+      "ranges": ["left"],
+      "status": "false alarm"
+    }
+  },
+  {
+    "code": "a { width: $size; }",
+    "fixed": "a { inline-size: $size; }",
+    "ranges": ["width"],
+    "reason": "The property is known even when its value is not",
+    "syntax": "scss",
+    "category": "Preprocessors",
+    "plugin": {
+      "fixed": "a { inline-size: $size; }",
+      "hasExactRanges": false,
+      "ranges": ["width: $size;"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { inline-size: $size; }",
+      "hasExactRanges": true,
+      "ranges": ["width"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: 10vw; // left\n}",
+    "fixed": "a { font-size: 10vi; // left\n}",
+    "ranges": ["vw"],
+    "reason": "A Sass comment is kept",
+    "syntax": "scss",
+    "category": "Preprocessors",
+    "plugin": {
+      "fixed": "a { font-size: 10vi; // left\n}",
+      "hasExactRanges": false,
+      "ranges": ["font-size: 10vw;"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: 10vi; // left\n}",
+      "hasExactRanges": true,
+      "ranges": ["vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { float: @left; }",
+    "reason": "A Less variable",
+    "syntax": "less",
+    "category": "Preprocessors",
+    "fixed": "a { float: @left; }",
+    "ranges": [],
+    "plugin": {
+      "fixed": "a { float: @left; }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { float: @left; }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { width: @size; }",
+    "fixed": "a { inline-size: @size; }",
+    "ranges": ["width"],
+    "reason": "The property is known even when its value is not",
+    "syntax": "less",
+    "category": "Preprocessors",
+    "plugin": {
+      "fixed": "a { inline-size: @size; }",
+      "hasExactRanges": false,
+      "ranges": ["width: @size;"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { inline-size: @size; }",
+      "hasExactRanges": true,
+      "ranges": ["width"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: calc(10vw + 5vw) }",
+    "fixed": "a { font-size: calc(10vi + 5vi) }",
+    "ranges": ["vw", "vw"],
+    "reason": "The same unit twice",
+    "category": "Several problems",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-size: calc(10vi + 5vi) }",
+      "hasExactRanges": false,
+      "ranges": ["font-size: calc(10vw + 5vw)", "font-size: calc(10vw + 5vw)"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: calc(10vi + 5vi) }",
+      "hasExactRanges": true,
+      "ranges": ["vw", "vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-size: clamp(1vh, 2vw, 3vmax) }",
+    "fixed": "a { font-size: clamp(1vb, 2vi, 3vmax) }",
+    "ranges": ["vh", "vw"],
+    "reason": "Two units, beside one with no direction",
+    "category": "Several problems",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-size: clamp(1vb, 2vi, 3vmax) }",
+      "hasExactRanges": false,
+      "ranges": [
+        "font-size: clamp(1vh, 2vw, 3vmax)",
+        "font-size: clamp(1vh, 2vw, 3vmax)"
+      ],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { font-size: clamp(1vb, 2vi, 3vmax) }",
+      "hasExactRanges": true,
+      "ranges": ["vh", "vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { width: 10vw !important }",
+    "fixed": "a { inline-size: 10vi !important }",
+    "ranges": ["width", "vw"],
+    "reason": "A property and its unit",
+    "category": "Several problems",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { inline-size: 10vi !important }",
+      "hasExactRanges": false,
+      "ranges": ["width: 10vw !important", "width: 10vw !important"],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { inline-size: 10vi !important }",
+      "hasExactRanges": true,
+      "ranges": ["width", "vw"],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { background: url(hero-10vw.png) }",
+    "reason": "A file name",
+    "category": "Strings, URLs and comments",
+    "fixed": "a { background: url(hero-10vw.png) }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { background: url(hero-10vi.png) }",
+      "hasExactRanges": false,
+      "ranges": ["background: url(hero-10vw.png)"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "a { background: url(hero-10vw.png) }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { background: url(\"50vh.png\") }",
+    "reason": "A file name",
+    "category": "Strings, URLs and comments",
+    "fixed": "a { background: url(\"50vh.png\") }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { background: url(\"50vb.png\") }",
+      "hasExactRanges": false,
+      "ranges": ["background: url(\"50vh.png\")"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "a { background: url(\"50vh.png\") }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a::before { content: \"10vw\" }",
+    "reason": "Text people read",
+    "category": "Strings, URLs and comments",
+    "fixed": "a::before { content: \"10vw\" }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a::before { content: \"10vi\" }",
+      "hasExactRanges": false,
+      "ranges": ["content: \"10vw\""],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "a::before { content: \"10vw\" }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { font-family: \"10vh Sans\", serif }",
+    "reason": "The name of a font",
+    "category": "Strings, URLs and comments",
+    "fixed": "a { font-family: \"10vh Sans\", serif }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { font-family: \"10vb Sans\", serif }",
+      "hasExactRanges": false,
+      "ranges": ["font-family: \"10vh Sans\", serif"],
+      "status": "false alarm"
+    },
+    "stylelint": {
+      "fixed": "a { font-family: \"10vh Sans\", serif }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { color: red /* 10vw */ }",
+    "reason": "A comment",
+    "category": "Strings, URLs and comments",
+    "fixed": "a { color: red /* 10vw */ }",
+    "ranges": [],
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { color: red /* 10vw */ }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    },
+    "stylelint": {
+      "fixed": "a { color: red /* 10vw */ }",
+      "hasExactRanges": false,
+      "ranges": [],
+      "status": "correct"
+    }
+  },
+  {
+    "code": "a { background: url(hero-10vw.png) 0 0 / 10vw }",
+    "fixed": "a { background: url(hero-10vw.png) 0 0 / 10vi }",
+    "ranges": ["vw"],
+    "reason": "A file name beside a real unit",
+    "category": "Strings, URLs and comments",
+    "syntax": "css",
+    "plugin": {
+      "fixed": "a { background: url(hero-10vi.png) 0 0 / 10vi }",
+      "hasExactRanges": false,
+      "ranges": [
+        "background: url(hero-10vw.png) 0 0 / 10vw",
+        "background: url(hero-10vw.png) 0 0 / 10vw"
+      ],
+      "status": "wrong count"
+    },
+    "stylelint": {
+      "fixed": "a { background: url(hero-10vw.png) 0 0 / 10vi }",
+      "hasExactRanges": true,
+      "ranges": ["vw"],
+      "status": "correct"
+    }
+  }
+]

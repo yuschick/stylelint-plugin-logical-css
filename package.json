@@ -24,6 +24,7 @@
     "./package.json": "./package.json"
   },
   "scripts": {
+    "baseline": "node scripts/baseline/index.ts",
     "build": "tsdown",
     "dev": "tsdown --watch",
     "lint": "eslint '**/*.{js,cjs,mjs,ts,cts,mts}'",

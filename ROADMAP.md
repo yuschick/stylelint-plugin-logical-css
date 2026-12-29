@@ -74,7 +74,7 @@ In order. Each builds on the one before, except 5 and 6, which can overlap.
 **Outcome:** every pull request proves the plugin builds, lints and passes on every supported Stylelint version.
 
 - [x] Create `release/v3.0.0`, and open its draft pull request to `main`.
-- [ ] Record the 2.1.1 baseline.
+- [x] Record the 2.1.1 baseline.
 - [ ] Port the pull request checks: lint, format, types, unused code, build, package shape, commit titles, and a matrix of Stylelint 16.7, 16, 17 and 18. Today only the tests run, so a pull request that breaks the build passes.
 - [ ] Port the ESLint, Prettier, TypeScript and Knip setup, the conventions in `docs/conventions/`, and `AGENTS.md`.
 - [ ] Update dependencies, close the 5 open Dependabot pull requests, and group future ones.

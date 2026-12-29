@@ -1,0 +1,22 @@
+{
+  "install": {
+    "packageCount": 1,
+    "size": 61791
+  },
+  "javascript": {
+    "fileCount": 4,
+    "gzipSize": 7311,
+    "size": 31939
+  },
+  "manifest": {
+    "dependencies": [],
+    "exportConditions": ["import", "require"],
+    "hasTypes": true,
+    "stylelintRange": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0"
+  },
+  "tarball": {
+    "fileCount": 11,
+    "size": 13125,
+    "unpackedSize": 61269
+  }
+}

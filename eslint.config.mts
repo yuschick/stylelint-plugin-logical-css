@@ -71,6 +71,16 @@ export default defineConfig([
   },
 
   /* --------------------------------------------------
+   * Scripts, whose keys follow the order they are read in
+   * -------------------------------------------------- */
+  {
+    files: ["scripts/**/*.ts"],
+    rules: {
+      "sort-keys": "off",
+    },
+  },
+
+  /* --------------------------------------------------
    * Prettier (MUST BE LAST)
    * -------------------------------------------------- */
   prettier,
