@@ -1,6 +1,6 @@
 # v3 Roadmap
 
-**Status:** in progress, started December 2026. Milestone 1 is next.
+**Status:** in progress, started December 2026. Milestone 1 is under way.
 
 v3 makes the plugin correct first and complete second. It fixes what v2 gets wrong, covers logical CSS that nothing else covers, and moves the project to the tooling, conventions and release pipeline of `stylelint-plugin-defensive-css` v3. This is a smaller project: 3 rules instead of 31, and most of the groundwork can be ported.
 
@@ -71,14 +71,49 @@ In order. Each builds on the one before, except 5 and 6, which can overlap.
 
 ### 1. Tooling and CI
 
-**Outcome:** every pull request proves the plugin builds, lints and passes on every supported Stylelint version.
+**Outcome:** every pull request proves the plugin builds, lints and passes on every supported Stylelint version, and GitHub won't merge one that doesn't.
 
 - [x] Create `release/v3.0.0`, and open its draft pull request to `main`.
 - [x] Record the 2.1.1 baseline.
-- [ ] Port the pull request checks: lint, format, types, unused code, build, package shape, commit titles, and a matrix of Stylelint 16.7, 16, 17 and 18. Today only the tests run, so a pull request that breaks the build passes.
 - [ ] Port the ESLint, Prettier, TypeScript and Knip setup, the conventions in `docs/conventions/`, and `AGENTS.md`.
-- [ ] Update dependencies, close the 5 open Dependabot pull requests, and group future ones.
+- [ ] Port the pull request checks: lint, format, types, unused code, build, package shape, pull request titles, and a matrix of Stylelint 16.7, 16, 17 and 18. Today only the tests run, so a pull request that breaks the build passes.
+- [ ] Harden the workflows: pin every action to a commit, give every job a time limit, cancel outdated runs, and check new dependencies for known vulnerabilities.
+- [x] Close the 5 open Dependabot pull requests.
+- [ ] Update dependencies.
+- [ ] Group future Dependabot updates, include GitHub Actions, and target `release/v3.0.0`. This needs a small pull request to `main`, because GitHub reads `dependabot.yml` from the default branch.
+- [ ] Add `SECURITY.md` and `CONTRIBUTING.md`.
+- [ ] Apply the [repository settings](#repository-settings).
 - [ ] Ship ESM only, with types for every export, `engines`, and `stylelint: ^16.7.0 || ^17.0.0 || ^18.0.0`.
+
+#### Repository settings
+
+Checked on December 29, 2026. No setting has changed yet. "New" marks what defensive-css doesn't have either, and should get too.
+
+**Apply now**
+
+| Setting | Today | Change to |
+| --- | --- | --- |
+| Branch protection | An older rule on `main` only. Nothing protects `release/**`. | The `Main` ruleset from defensive-css, for `main` and `release/**`: no deletion or force pushes, and changes only by squashed pull request, with a code owner's approval and every thread resolved. Administrators can bypass it, because a sole maintainer can't approve their own pull request. Then delete the older rule. |
+| Release tags (new) | Unprotected | A ruleset that stops any tag being moved or deleted. |
+| Squash message | Title and commits | Pull request title only, because titles become changelog entries. |
+| Dependabot alerts (new) | Off | On |
+| Secret push protection (new) | Off. Scanning is on. | On, so a push that contains a token is refused. |
+| Private vulnerability reporting (new) | Off | On, with `SECURITY.md` pointing to it. |
+
+**Apply once the ported checks have run**
+
+| Setting | Today | Change to |
+| --- | --- | --- |
+| Required checks | None | Every pull request check, by the name it ran under. |
+| Actions pinned to a commit (new) | Not required | Required, after the workflows on both `main` and `release/v3.0.0` are pinned. |
+
+**Wait for 3.0.0**
+
+| Setting | Why |
+| --- | --- |
+| Dependabot security updates | They always target `main`, where v2 is frozen. Until then, alerts show what to update on the release branch. |
+
+Already right: Actions get a read-only token and can't approve pull requests, CodeQL runs weekly, merged branches are deleted, and `CODEOWNERS` is in place.
 
 ### 2. Release pipeline
 
@@ -98,9 +133,8 @@ These match how defensive-css is set up today, checked on December 29, 2026.
 1. **Release App.** Reuse the one from defensive-css. In GitHub's **Settings → Developer settings → GitHub Apps**, edit it, open **Install App**, and add this repository to the selected ones. Keep defensive-css selected.
 2. **Variable and secret.** In this repository's Actions settings, add the variable `RELEASE_APP_CLIENT_ID`, with the same value as in defensive-css, and the secret `RELEASE_APP_PRIVATE_KEY`, with the whole `.pem` file. If the file is gone, generate another key on the App's page, and keep the old one, which defensive-css uses.
 3. **Environment.** In **Settings → Environments**, create `npm`, and limit its deployment branches to `release/*`.
-4. **Squash message.** In **Settings → General → Pull Requests**, set the default squash message to **Pull request title**, because titles become changelog entries.
-5. **Ruleset.** Export `Main` from defensive-css under **Settings → Rules → Rulesets**, and import it here. Before saving, check that it's active, that Repository admin and the App can **always** bypass it, and that it targets the default branch and `release/**/*`. Turn off **Require status checks to pass** until the ported checks have run here.
-6. **Old protection.** Only after step 5, delete the `main` rule in **Settings → Branches**. It has no bypass for the App, so the release couldn't merge into `main`.
+4. **Rulesets.** In **Settings → Rules → Rulesets**, open `Main`, and add the App to the bypass list as **Always**. Without it, the release can't merge into `main`.
+5. **Immutable releases.** In **Settings → General → Releases**, turn on release immutability, so a published release and its tag can't change.
 
 **Part B: npm, on the day of the first candidate**
 
@@ -120,7 +154,6 @@ The connection expires if nothing is published within 2 days.
 
 1. In the package's **Settings → Publishing access**, require 2FA and disallow tokens.
 2. Delete the `NPM_TOKEN` and `GH_TOKEN` secrets, and revoke the tokens once nothing else uses them.
-3. Turn **Require status checks to pass** back on in the ruleset, with the names of the checks as they ran here.
 
 ### 3. Correct rules
 
@@ -167,6 +200,7 @@ The connection expires if nothing is published within 2 days.
 - [ ] Use release candidates in real projects, and ask for feedback in #142.
 - [ ] Record the 3.0.0 baseline beside 2.1.1, on one machine, for the release notes.
 - [ ] Release 3.0.0 after at least 2 weeks of candidates with no breaking issues.
+- [ ] Point Dependabot back at `main`, and turn on its security updates.
 - [ ] Write a launch post from the comparison.
 
 ## Audit findings
@@ -207,7 +241,7 @@ Each was reproduced with the published 2.1.1.
 | # | Finding | Change |
 | --- | --- | --- |
 | 15 | The package claims Stylelint 14 and newer. Fixes do nothing before 16.7, and on 14.0.0 the messages are broken too. | Raise the floor to 16.7. |
-| 16 | CI runs only the tests, on one Stylelint version. `main` requires no checks. | Milestone 1 |
+| 16 | CI runs only the tests, on one Stylelint version. `main` requires no checks, and nothing protects release branches. Dependabot alerts and secret push protection are off. | Milestone 1 |
 | 17 | Releases use two long-lived tokens, run no checks, put an input directly into a shell command, and publish to npm before merging to `main`. | Milestone 2 |
 | 18 | Every rule's `meta.url` opens the repository, not the rule. | Point each at its page. |
 | 19 | Unused code: `csstype`, `logicalAxis`, `logicalInlinePoints` and `logicalValues`. | Remove it, and run Knip in CI. |
